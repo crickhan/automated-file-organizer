@@ -75,7 +75,7 @@ Screenshots demonstrating the following are included:
 - The organized directory after successful execution.
 
 ### Before Execution
-![Before Organization](screenshots/before-organization.png)
+![Before Organization](Screenshots/before-organization.png)
 
 ### After Execution
-![After Organization](screenshots/after-organization.png)
+![After Organization](Screenshots/after-organization.png)
