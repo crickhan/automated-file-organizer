@@ -1,5 +1,9 @@
 # File Organizer
 
+## Internship Details
+
+**Intern ID:** CITS9940
+
 ## 1. Project Overview
 
 The **File Organizer** is a Python-based utility that automatically organizes files in a specified directory according to their file extensions.
